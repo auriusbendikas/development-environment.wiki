@@ -1,0 +1,29 @@
+Every development environment machine configuration file must be stored in the ``$HOME/.development-environment`` folder. To create configuration folder please paste this into git bash:
+```sh
+mkdir $HOME/.development-environment
+```
+
+Each machine configuration file must be named ``{{machine-name}}.yml``. Below is an example file for ``aem`` development machine — ``$HOME/.development-environment/aem.yml``:
+```yaml
+---
+
+macaddress: 1227E07CAE49
+eclipse_installer_projects:
+  - git@github.com:auriusbendikas/development-environment.git
+```
+
+# Listing available configuration options 
+
+Some of Ansible roles can be customized and exposes configurations variables inside {{role-name}}/vars/main.yml. To list all available customization variables with default values please execute this bash script at the root folder of this repository:
+```sh
+find . -type f -path '*/vars/*.yml' -printf '\n\033[32m%h/%f:\033[0m\n' -exec cat {} \;
+```
+
+# Enabling bridged network adapter
+
+Sometimes it is desired to expose your development environment inside your network. To do that you can enable additional bridged adapter by specifying ``macaddress`` value inside ``{{machine-name}}.yml`` configuration file. This will redirect all network traffic via this adapter and others will be able to access your environment via IP or Hostname. Example configuration:
+```yaml
+---
+
+macaddress: 1227E07CAE49
+```

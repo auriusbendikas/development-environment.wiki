@@ -9,7 +9,7 @@ Each machine configuration file must be named ``{{machine-name}}.yml``. Below is
 
 macaddress: 1227E07CAE49
 eclipse_installer_projects:
-  - git@github.com:auriusbendikas/development-environment.git
+  - git@github.com:auriusbendikas/eclipse-installer.git
 ```
 
 # Listing available configuration options 

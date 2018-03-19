@@ -28,6 +28,8 @@
       cat > $HOME/.ssh/config << EOF
       Host github.com
         ProxyCommand connect -h %h %p
+        Hostname ssh.github.com
+        Port 443
       EOF
       ```
 0. Restart git bash.

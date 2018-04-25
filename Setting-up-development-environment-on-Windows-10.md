@@ -1,7 +1,7 @@
 1. Download and install the latest versions of the following software.
-   - [Git client](https://git-scm.com/download/win) - tested with 2.14.1
-   - [VirtualBox](https://www.virtualbox.org/wiki/Downloads) - tested with 5.1.26
-   - [Vagrant](https://www.vagrantup.com/downloads.html) - tested with 2.0.0
+   - [Git client](https://git-scm.com/download/win) - tested with 2.16.2
+   - [VirtualBox](https://www.virtualbox.org/wiki/Downloads) - tested with 5.2.8
+   - [Vagrant](https://www.vagrantup.com/downloads.html) - tested with 2.0.3
 0. Add **user** environment variable named ``HOME`` with value ``%USERPROFILE%``. To do it paste this into git bash:
    ```sh
    setx HOME "%USERPROFILE%"

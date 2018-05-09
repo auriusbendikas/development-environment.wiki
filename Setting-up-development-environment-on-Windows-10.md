@@ -48,6 +48,7 @@
    vagrant up
    ```
 0. Wait for installation to complete it might take up to an hour depending on CPU and internet speed. You can monitor progress in the git bash console.
+0. If you have encountered any errors, please check the [[troubleshooting]] section.
 0. Restart vagrant box by typing:
    ```sh
    vagrant reload

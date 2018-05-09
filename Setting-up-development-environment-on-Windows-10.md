@@ -37,7 +37,7 @@
    ```sh
    vagrant plugin install vagrant-proxyconf vagrant-timezone vagrant-vbguest
    ```
-0. I would recommend downloading and replacing your global GIT configuration file (``$HOME/.gitconfig``) with this [.gitconfig](//raw.githubusercontent.com/auriusbendikas/development-environment/master/ansible-roles/git/templates/.gitconfig.j2). Just replace  {{ git_user }} and {{ git_mail }} with your user name and email respectfully. Or you can just copy [core] section of the file to your existing config file. Without this ansible installation scripts might fail on Windows environments due to line ending mismatch.
+0. I would recommend downloading and replacing your global GIT configuration file (``$HOME/.gitconfig``) with this [.gitconfig](//raw.githubusercontent.com/auriusbendikas/development-environment/master/ansible-roles/git/templates/.gitconfig.j2). Just replace  {{ git_user }} and {{ git_mail }} with your user name and email respectfully. Or you can just copy `[core]` section of the file to your existing config file. Without this ansible installation scripts might fail on Windows environments due to line ending mismatch.
 0. Clone this repository.
 0. If you have your public ssh key located at ``$HOME/.ssh/id_rsa.pub``, it will be automatically copied to the development environment.
 

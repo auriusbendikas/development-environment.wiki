@@ -9,7 +9,7 @@ This project automates creation and provisioning of development environments. It
 
 # More information
 
-* [[Setting up development environment on Windows 10]]
+* [[Setting up development environment on Windows]]
 * [[Installing Eclipse]]
 * [[Customizing vagrant development environment]]
 * [[Vagrant command line cheat sheet]]

@@ -3,8 +3,8 @@ This project automates creation and provisioning of development environments. It
 # Project details
 
 * All available vagrant development environments are listed under [machines](../tree/master/machines) folder.
-* Each development environment usually consists of a ``Vagrantfile`` and ``environment.yml`` (file name can be customized).
-* ``environment.yml`` lists all Ansible roles that will be executed to provision development environment.
+* Each development environment usually consists of a ``Vagrantfile`` and ``environment.yaml`` (file name can be customized).
+* ``environment.yaml`` lists all Ansible roles that will be executed to provision development environment.
 * Implementation code for Ansibe roles is located in [ansible-roles](../tree/master/ansible-roles) folder.
 
 # More information

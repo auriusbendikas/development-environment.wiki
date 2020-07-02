@@ -6,15 +6,19 @@ mkdir $HOME/.development-environment
 Each machine configuration file must be named ``{{machine-name}}.yaml``. Below is an example file for ``aem`` development machine — ``$HOME/.development-environment/aem.yaml``:
 ```yaml
 ---
-
-macaddress: 1227E07CAE49
+vm_cpus: 4
+vm_memory: 8192
+vm_macaddress: 1227E07CAE49
+git_user: John Doe
+git_mail: email@gmail.com
+dpi: 192
 eclipse_installer_projects:
   - git@github.com:auriusbendikas/eclipse-installer.git
 ```
 
 # Listing available configuration options 
 
-Some of Ansible roles can be customized and exposes configurations variables inside {{role-name}}/vars/main.yaml. To list all available customization variables with default values please execute this bash script at the root folder of this repository:
+Some of Ansible roles can be customized and exposes configurations variables inside {{role-name}}/vars/main.yaml. To list all available customization variables with default values please execute this bash script at the root folder of [ansible-scripts](/auriusbendikas/ansible-scripts) repository:
 ```sh
 find . -type f -path '*/vars/*.yaml' -printf '\n\033[32m%h/%f:\033[0m\n' -exec cat {} \;
 ```

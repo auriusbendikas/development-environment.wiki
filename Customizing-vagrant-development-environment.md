@@ -18,9 +18,9 @@ eclipse_installer_projects:
 
 # Listing available configuration options 
 
-Some of Ansible roles can be customized and exposes configurations variables inside {{role-name}}/vars/main.yaml. To list all available customization variables with default values please execute this bash script at the root folder of [ansible-scripts](/auriusbendikas/ansible-scripts) repository:
+Some of Ansible roles can be customized and exposes configurations variables inside {{role-name}}/defaults/main.yaml. To list all available customization variables with default values please execute this bash script at the root folder of [ansible-scripts](/auriusbendikas/ansible-scripts) repository:
 ```sh
-find . -type f -path '*/vars/*.yaml' -printf '\n\033[32m%h/%f:\033[0m\n' -exec cat {} \;
+find . -type f -path '*/defaults/*.yaml' -printf '\n\033[32m%h/%f:\033[0m\n' -exec cat {} \;
 ```
 
 # Enabling bridged network adapter

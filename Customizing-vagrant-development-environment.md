@@ -29,5 +29,5 @@ Sometimes it is desired to expose your development environment inside your netwo
 ```yaml
 ---
 
-macaddress: 1227E07CAE49
+vm_macaddress: 1227E07CAE49
 ```

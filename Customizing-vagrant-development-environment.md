@@ -28,6 +28,5 @@ find . -type f -path '*/defaults/*.yaml' -printf '\n\033[32m%h/%f:\033[0m\n' -ex
 Sometimes it is desired to expose your development environment inside your network. To do that you can enable additional bridged adapter by specifying ``vm_macaddress`` value inside ``{{machine-name}}.yaml`` configuration file. This will redirect all network traffic via this adapter and others will be able to access your environment via IP or Hostname. Example configuration:
 ```yaml
 ---
-
 vm_macaddress: 1227E07CAE49
 ```
